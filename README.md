@@ -1,24 +1,31 @@
- IS 325: Mobile Application Development
- Group Assignment — Group 11
+# IS 325: Mobile Application Development
+## Group Assignment: Group 11
 
-Group Members
+## Group Members
 
-| S/N| Full Name | Registration Number |
-  1. RACHEL CLAVEL KAZEMBE  34520/T.2024 
-  2. ROSADA AMON MSUYA      33374/T.2024
-  3. JOHNSON SAIMON KILASI  33319/T.2024
-  4. FRANK EMMANUEL EDWARD  34790/T.2024  
-  5. SAID MASEBU MONGEZA    32838 /T.2024  
-  6. ANIFA SWALEHE SAID     34682 /T.2024
+| S/N | Full Name | Registration Number |
+|-----|-----------|---------------------|
+| 1 | Rachel Clavel Kazembe | 34520/T.2024 |
+| 2 | Rosada Amon Msuya | 33374/T.2024 |
+| 3 | Johnson Saimon Kilasi | 33319/T.2024 |
+| 4 | Frank Emmanuel Edward | 34790/T.2024 |
+| 5 | Said Masebu Mongeza | 32838/T.2024 |
+| 6 | Anifa Swaleh Said | 34682/T.2024 |
 
-Assignment Details
+## How to Run the Programs
 
-The assignment consists of five questions, each with its own main.dart file. Each question is designed to test your understanding of Dart programming concepts and your ability to implement them in a mobile application. The questions cover a range of topics, including data types, control structures, functions, and classes.
-
-Instructions running these program folders
-
-1. Fork this repository and clone it to your local machine.
-2. Create a new branch for each question.
-3. Implement the required functionality in the main.dart file for each question.
-
-
+1. Install the [Dart SDK](https://dart.dev/get-dart) (or Flutter, which includes Dart) and check it with `dart --version`.
+2. Clone the repository and open its folder:
+   ```bash
+   git clone https://github.com/<owner>/IS325-Dart-Assignment-Group-11.git
+   cd IS325-Dart-Assignment-Group-11
+   ```
+3. Run each question from the repository folder:
+   ```bash
+   dart run question_1/main.dart
+   dart run question_2/main.dart
+   dart run question_3/main.dart
+   dart run question_4/main.dart
+   dart run question_5/main.dart
+   ```
+4. If a program asks for input, type it in the terminal and press Enter.
